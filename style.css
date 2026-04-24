@@ -23,6 +23,7 @@ main{
     box-shadow: 4px 4px black;
     padding: 24px;
 
+
 }
 
  .img{
@@ -36,9 +37,12 @@ span{
     border-radius: 5px;
     margin-top: 15px;
 }
-p.date{
+ time{
     margin-top: 12px;
+
+    display: block;
 }
+
 
  
 a{
